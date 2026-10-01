@@ -467,7 +467,7 @@ a {
 
 .screenshot-grid {
   display: grid;
-  grid-template-columns: 1.5fr 1fr;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -480,19 +480,17 @@ a {
 }
 
 .screenshot-featured {
-  grid-row: span 2;
+  grid-column: 1 / -1;
 }
 
 .screenshot img {
+  display: block;
   width: 100%;
-  height: 100%;
-  min-height: 260px;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 13 / 6;
   object-fit: cover;
   transition: transform 220ms ease;
-}
-
-.screenshot-featured img {
-  min-height: 538px;
 }
 
 .screenshot:hover img {
@@ -990,13 +988,13 @@ a {
   }
 
   .screenshot-featured {
-    grid-row: auto;
+    grid-column: auto;
   }
 
   .screenshot img,
   .screenshot-featured img {
     min-height: 0;
-    aspect-ratio: 16 / 9;
+    aspect-ratio: 13 / 6;
   }
 
   .release-inner {
