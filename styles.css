@@ -192,30 +192,31 @@ a {
   color: var(--green);
 }
 
+.visually-hidden {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+}
+
 .game-hero {
   position: relative;
-  min-height: min(720px, calc(100svh - 96px));
   overflow: hidden;
   border-bottom: 1px solid rgba(110, 205, 24, 0.42);
   background: #050706;
 }
 
-.game-hero-media,
-.game-hero-shade {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-}
-
 .game-hero-media {
-  object-fit: cover;
-  object-position: center;
-  opacity: 0.82;
-}
-
-.game-hero-shade {
-  background: rgba(0, 0, 0, 0.48);
+  display: block;
+  width: min(100%, 1475px);
+  height: auto;
+  margin: 0 auto;
+  object-fit: contain;
 }
 
 .game-hero-inner {
@@ -223,14 +224,16 @@ a {
   display: flex;
   align-items: center;
   width: min(100% - 48px, var(--content));
-  min-height: inherit;
   margin: 0 auto;
-  padding: 64px 0 88px;
+  padding: 28px 0 64px;
 }
 
 .game-hero-copy {
-  width: min(690px, 68%);
-  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.9);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 36px;
+  width: 100%;
 }
 
 .game-lockup {
@@ -278,7 +281,7 @@ a {
 
 .game-summary {
   max-width: 580px;
-  margin-top: 24px;
+  margin-top: 0;
   color: var(--text);
   font-size: 20px;
   font-weight: 600;
@@ -287,8 +290,9 @@ a {
 .hero-actions {
   display: flex;
   align-items: center;
+  flex: 0 0 auto;
   gap: 24px;
-  margin-top: 34px;
+  margin-top: 0;
 }
 
 .store-status {
@@ -810,7 +814,8 @@ a {
   }
 
   .game-hero-copy {
-    width: min(680px, 80%);
+    flex-wrap: wrap;
+    width: 100%;
   }
 
   .risk-grid {
@@ -885,23 +890,22 @@ a {
   }
 
   .game-hero {
-    min-height: 690px;
+    min-height: 0;
   }
 
   .game-hero-media {
-    object-position: 56% center;
-  }
-
-  .game-hero-shade {
-    background: rgba(0, 0, 0, 0.52);
+    width: 100%;
   }
 
   .game-hero-inner {
-    align-items: flex-end;
-    padding: 52px 0 88px;
+    align-items: center;
+    padding: 24px 0 58px;
   }
 
   .game-hero-copy {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
     width: 100%;
   }
 
@@ -925,7 +929,7 @@ a {
 
   .game-summary {
     max-width: 430px;
-    margin-top: 18px;
+    margin-top: 0;
     font-size: 18px;
   }
 
@@ -933,7 +937,7 @@ a {
     align-items: stretch;
     flex-direction: column;
     gap: 12px;
-    margin-top: 26px;
+    margin-top: 0;
   }
 
   .store-status {
