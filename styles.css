@@ -63,7 +63,7 @@ nav a:hover, nav a[aria-current], .explore:hover { color: var(--amber); }
 }
 footer { border-top: 1px solid var(--line); }
 footer .wrap { gap: 26px; padding: 26px 0; }
-footer p, .note { color: var(--muted); font-size: .875rem; }
+footer p { color: var(--muted); font-size: .875rem; }
 footer nav a { font-size: 12px; height: 44px; }
 
 /* The splash is a crop of a gameplay frame. Leave the HUD in the full stills. */
@@ -195,7 +195,6 @@ article p, .cycle p { color: #ceccc8; max-width: 42ch; font-size: 17px; }
 .waves button { padding: 0 16px; letter-spacing: .06em; }
 [aria-pressed="true"] { background: var(--amber); border-color: var(--amber); color: #141414 !important; }
 figcaption.label { color: var(--muted); margin-top: 12px; font-size: 11px; }
-.note { padding-block: 24px; text-align: center; }
 
 body:has(dialog[open]) { overflow: hidden; }
 dialog { color: var(--text); width: min(94%, 1280px); background: #151617; border: 1px solid #444; padding: 0; }
@@ -446,7 +445,6 @@ dialog img, dialog video { max-height: 72dvh; object-fit: contain; }
   .waves button { font-size: 12px; padding: 0 12px; flex: 1; }
   .cycle .wrap { gap: 22px; }
   .cycle h2 { margin-bottom: 20px; }
-  .note { text-align: left; }
   footer .wrap { flex-direction: column; align-items: start; gap: 12px; }
   footer nav { order: 1; }
   footer p { order: 2; }

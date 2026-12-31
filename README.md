@@ -28,9 +28,7 @@ only when someone follows the watch link.
 ## Gameplay media
 
 The WebPs and silent 24-second MP4 show pre-release gameplay from the Swarmfall
-Astra experiment. These are staged Unity Editor captures with test profiles,
-including invulnerability in some scenes. They do not establish Play Store
-availability or the contents of a distributed build.
+Astra experiment. These captures do not establish Play Store availability or the contents of a distributed build.
 
 | Asset | Source in Astra | Capture |
 | --- | --- | --- |

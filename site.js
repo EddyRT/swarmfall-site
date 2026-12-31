@@ -83,7 +83,7 @@ if (splash) {
         viewer.querySelector('h2').textContent = isMovie ? 'Pre-release gameplay'
           : link.closest('article')?.querySelector('h3').textContent || document.querySelector('figcaption').textContent;
         description.textContent = isMovie
-          ? 'Silent pre-release footage. Some encounters were staged with invulnerability enabled. The Drifter fights a horde, weighs three mods, faces the Hollow King and defends the evac pad.'
+          ? 'Silent pre-release footage. The Drifter fights a horde, weighs three mods, faces the Hollow King and defends the evac pad.'
           : link.querySelector('img').alt;
         if (isMovie) {
           element.controls = true;
