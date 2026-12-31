@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240">
+  <filter id="wear" color-interpolation-filters="sRGB">
+    <feTurbulence type="fractalNoise" baseFrequency=".29 .42" numOctaves="3" stitchTiles="stitch" seed="24"/>
+    <feColorMatrix values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  1 0 0 0 0"/>
+    <feComponentTransfer><feFuncA type="table" tableValues="0 0 0 0 .005 .025 .07 .26 .96 1 1"/></feComponentTransfer>
+  </filter>
+  <path filter="url(#wear)" d="M0 0h360v240H0z"/>
+</svg>
